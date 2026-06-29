@@ -1,0 +1,8 @@
+# Local Voice AI Assistant v3.6 Duplex
+requests>=2.31.0
+numpy>=1.24.0
+sounddevice>=0.4.6
+faster-whisper>=1.0.0
+ddgs>=3.9.0
+PyPDF2>=3.0.0
+tqdm>=4.66.0
