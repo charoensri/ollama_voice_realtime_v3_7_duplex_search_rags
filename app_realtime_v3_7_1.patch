@@ -1,0 +1,18 @@
+# --- app_realtime_v3_7_1.py
+# +++ app_realtime_v3_7_1.py
+# @@
+#  import logging
+# +# Disable all logging output for this script
+# +logging.disable(logging.CRITICAL)
+#  log = logging.getLogger(__name__)
+ 
+
+--- app_realtime_v3_7_1.py
++++ app_realtime_v3_7_1.py
+@@ -84,1 +86,4 @@
++# Disable all logging output
++logging.disable(logging.CRITICAL)
++
+ log = logging.getLogger("voiceai-v3.7")
+
+ # ----------------------------- Config -----------------------------

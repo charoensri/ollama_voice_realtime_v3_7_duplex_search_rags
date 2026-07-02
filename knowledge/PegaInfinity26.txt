@@ -1,0 +1,10 @@
+The conversations focus on the transition from App Studio to Infinity Studio (Dev Studio) in Pega, highlighting changes in development practices and platform capabilities. Key points include:
+The Save Data Page Automation step is only available in Dev Studio, not App Studio, which is expected behavior and may be intended for simplification  
+There is discussion about whether low-code/no-code platforms should encourage development primarily in App Studio, but recent changes suggest a shift back to Dev Studio for greater control  
+With Release 26, Solution Designers and Solution Builders now work in the same environment, signaling the end of App Studio and a unified experience in Infinity Studio
+The community notes that App Studio is being replaced by Blueprint, and Dev Studio is no longer seen negatively 
+Low-coders are expected to use Blueprint, with AI-assisted development available in Infinity Studio
+Infinity Studio is described as resembling Blueprint, but with enhanced Dev Studio features and abstraction, and there is anticipation for more advanced AI-driven development workflows 
+The transition enables broader development opportunities, fulfilling long-standing user aspirations= .
+There are still challenges, such as siloed agents for workflow and persona design, requiring users to take on broader roles 
+Overall, the conversations reflect a major shift in Pega's development environment, moving toward a unified studio with integrated roles, enhanced AI capabilities, and the phasing out of App Studio.
